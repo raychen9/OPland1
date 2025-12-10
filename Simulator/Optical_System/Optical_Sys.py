@@ -317,4 +317,3 @@ class OpticalSystem(Optic):
             self.surface_group.surfaces[6].aperture.r_max=self.pinhole_max_size
 
             self.surface_group.surfaces[7].aperture.r_max=self.pinhole_max_size
-
